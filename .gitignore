@@ -1,0 +1,37 @@
+# Target compilation output directory for Maven
+target/
+
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+
+
+# IntelliJ IDEA workspace settings metadata
+.idea/
+*.iml
+*.iws
+
+# OS-specific temporary caches
+.DS_Store
+Thumbs.db
+
+# Executable blocklists for total safety
+*.exe
+*.lib
+*.dll
+*.class
+
+
+### Mac OS ###
+.DS_Store
