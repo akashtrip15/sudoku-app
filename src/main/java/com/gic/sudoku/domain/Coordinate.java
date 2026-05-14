@@ -1,4 +1,9 @@
 package com.gic.sudoku.domain;
 
-public class Coordinate {
+import java.util.*;
+
+public record Coordinate(int row, int col) {
+    public String toFriendlyString() {
+        return (char) ('A' + row) + String.valueOf(col + 1);
+    }
 }
